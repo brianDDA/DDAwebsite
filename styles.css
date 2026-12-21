@@ -231,6 +231,17 @@ body.site-page {
   font-weight: normal;
 }
 
+.christmas-banner {
+    max-width: 1000px;
+    margin: 15px auto;
+}
+
+.christmas-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .hiring-banner {
   background: #f5f7fa;
   border: 1px solid #d6dce5;
